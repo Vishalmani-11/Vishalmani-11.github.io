@@ -15,6 +15,22 @@
     "sample": false
   },
   {
+  "repo": "EndEye",
+  "title": "EndEye",
+  "summary": "A Go-based web security reconnaissance tool for discovering potential attack surfaces, identifying interesting endpoints, and organizing security observations.",
+  "difficulty": 3,
+  "status": "Live",
+  "updated": "2026-12-14",
+  "featured": true,
+  "tags": [
+    "Go",
+    "Web Security",
+    "Reconnaissance",
+    "VAPT"
+  ],
+  "sample": false
+},
+  {
     "repo": "RedOps",
     "title": "RedOps",
     "summary": "Red team operations toolkit and notes.",
